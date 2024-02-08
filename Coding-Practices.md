@@ -17,7 +17,7 @@ When you are ready to start work on an Issue, the recommended workflow is as fol
 1. *Command line:* Check out the `main` branch (or whichever other branch you wish to start work from the head of).
 2. *Command line:* Run `git pull` to make sure you have the latest changes.
 3. *Command line:* Create a new branch with `git checkout -b XX_<branch_name>`, where `XX` is the Issue number and the branch name uses [snake_case](https://en.wikipedia.org/wiki/Snake_case), e.g., `3_blind_mice`.
-4. *Command line:* Whenever a change is made, commit it with a message starting with `#XX`, where again `XX` is the Issue number. This will provide updates to the Issue on progress that has been made.
+4. *Command line:* Whenever a change is made, commit it with a message starting with `#XX`, where again `XX` is the Issue number. This will provide updates to the Issue on progress that has been made. Note that formatting checks may cause your commits to fail on the first attempt - see [below](./Coding-Practices#formatting) for details.
 5. *Command line:* Once you are happy with your changes, push them to GitHub, e.g., with `git push -u origin 3_blind_mice`.
 6. *GitHub:* The first time you push the branch, a URL hint will appear for you to open a corresponding Pull Request (PR). Use that link (or the [New Pull Request button](https://github.com/pyroteus/movement/compare)) to open a PR.
 7. *GitHub:* Start the PR text box with "Closes #XX", where `XX` is the Issue number. This will create a link such that merging the PR will close the corresponding Issue. Fill the rest of the text box with details of what the PR sets out to do and how it achieves this.
@@ -32,3 +32,7 @@ When you are ready to start work on an Issue, the recommended workflow is as fol
 # Test Suite
 
 *[Details of the test suite will appear here]*
+
+# Formatting
+
+*[Details on formatting will appear here]*
