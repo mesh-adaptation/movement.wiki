@@ -21,9 +21,14 @@ When you are ready to start work on an Issue, the recommended workflow is as fol
 5. *Command line:* Once you are happy with your changes, push them to GitHub, e.g., with `git push -u origin 3_blind_mice`.
 6. *GitHub:* The first time you push the branch, a URL hint will appear for you to open a corresponding Pull Request (PR). Use that link (or the [New Pull Request button](https://github.com/pyroteus/movement/compare)) to open a PR.
 7. *GitHub:* Start the PR text box with "Closes #XX", where `XX` is the Issue number. This will create a link such that merging the PR will close the corresponding Issue. Fill the rest of the text box with details of what the PR sets out to do and how it achieves this.
-8. *GitHub:* In the right-hand panel, add yourself to the list of assignees, replicate any labels from the Issue, and assign someone as a reviewer (if in doubt of who to assign, put [jwallwork23](https://github.com/jwallwork23)).
-9. *GitHub:* See [below](./Coding-Practices#review-process) for details on the review process. Once the reviewer is happy with the changes, they will approve the changes and leave you to click the green "Merge pull request" button. DO NOT click this button until the PR has been approved.
+8. *GitHub:* In the right-hand panel, add yourself to the list of assignees and replicate any labels from the Issue.
+9. *GitHub:* Once you have pushed any changes required to make the [Test Suite](./Coding-Practices#test-suite) pass, assign someone as a reviewer (if in doubt of who to assign, put [jwallwork23](https://github.com/jwallwork23)).
+10. *GitHub:* See [below](./Coding-Practices#review-process) for details on the review process. Once the reviewer is happy with the changes, they will approve the changes and leave you to click the green "Merge pull request" button. DO NOT click this button until the PR has been approved.
 
 # Review Process
 
 *[Details of the review process will appear here]*
+
+# Test Suite
+
+*[Details of the test suite will appear here]*
