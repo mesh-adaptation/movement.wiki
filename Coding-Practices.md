@@ -14,15 +14,15 @@ Movement uses an [MIT license](../blob/main/LICENSE). Please familiarise yoursel
 # Pull Requests
 
 When you are ready to start work on an Issue, the recommended workflow is as follows.
-1. Check out the `main` branch (or whichever other branch you wish to start work from the head of).
-2. Run `git pull` to make sure you have the latest changes.
-3. Create a new branch with `git checkout -b XX_<branch_name>`, where `XX` is the Issue number, e.g., `3_blind_mice`.
-4. Whenever a change is made, commit it with a message starting with `#XX`, where again `XX` is the Issue number. This will provide updates to the Issue on progress that has been made.
-5. Once you are happy with your changes, push them to GitHub, e.g., with `git push -u origin 3_blind_mice`.
-6. The first time you push the branch, a URL hint will appear for you to open a corresponding Pull Request (PR). Use that link (or the [New Pull Request button](https://github.com/pyroteus/movement/compare)) to open a PR.
-7. Start the PR text box with "Closes #XX", where `XX` is the Issue number. This will create a link such that merging the PR will close the corresponding Issue. Fill the rest of the text box with details of what the PR sets out to do and how it achieves this.
-8. In the right-hand panel, add yourself to the list of assignees, replicate any labels from the Issue, and assign someone as a reviewer (if in doubt of who to assign, put [jwallwork23](https://github.com/jwallwork23)).
-9. See below for details on the review process. Once the reviewer is happy with the changes, they will approve the changes and leave you to click the green "Merge pull request" button. DO NOT click this button until the PR has been approved.
+1. *Command line:* Check out the `main` branch (or whichever other branch you wish to start work from the head of).
+2. *Command line:* Run `git pull` to make sure you have the latest changes.
+3. *Command line:* Create a new branch with `git checkout -b XX_<branch_name>`, where `XX` is the Issue number, e.g., `3_blind_mice`.
+4. *Command line:* Whenever a change is made, commit it with a message starting with `#XX`, where again `XX` is the Issue number. This will provide updates to the Issue on progress that has been made.
+5. *Command line:* Once you are happy with your changes, push them to GitHub, e.g., with `git push -u origin 3_blind_mice`.
+6. *GitHub:* The first time you push the branch, a URL hint will appear for you to open a corresponding Pull Request (PR). Use that link (or the [New Pull Request button](https://github.com/pyroteus/movement/compare)) to open a PR.
+7. *GitHub:* Start the PR text box with "Closes #XX", where `XX` is the Issue number. This will create a link such that merging the PR will close the corresponding Issue. Fill the rest of the text box with details of what the PR sets out to do and how it achieves this.
+8. *GitHub:* In the right-hand panel, add yourself to the list of assignees, replicate any labels from the Issue, and assign someone as a reviewer (if in doubt of who to assign, put [jwallwork23](https://github.com/jwallwork23)).
+9. *GitHub:* See [below](./Coding-Practices#review-process) for details on the review process. Once the reviewer is happy with the changes, they will approve the changes and leave you to click the green "Merge pull request" button. DO NOT click this button until the PR has been approved.
 
 # Review Process
 
