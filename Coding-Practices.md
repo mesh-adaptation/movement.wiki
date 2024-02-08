@@ -16,7 +16,7 @@ Movement uses an [MIT license](../blob/main/LICENSE). Please familiarise yoursel
 When you are ready to start work on an Issue, the recommended workflow is as follows.
 1. *Command line:* Check out the `main` branch (or whichever other branch you wish to start work from the head of).
 2. *Command line:* Run `git pull` to make sure you have the latest changes.
-3. *Command line:* Create a new branch with `git checkout -b XX_<branch_name>`, where `XX` is the Issue number, e.g., `3_blind_mice`.
+3. *Command line:* Create a new branch with `git checkout -b XX_<branch_name>`, where `XX` is the Issue number and the branch name uses [snake_case](https://en.wikipedia.org/wiki/Snake_case), e.g., `3_blind_mice`.
 4. *Command line:* Whenever a change is made, commit it with a message starting with `#XX`, where again `XX` is the Issue number. This will provide updates to the Issue on progress that has been made.
 5. *Command line:* Once you are happy with your changes, push them to GitHub, e.g., with `git push -u origin 3_blind_mice`.
 6. *GitHub:* The first time you push the branch, a URL hint will appear for you to open a corresponding Pull Request (PR). Use that link (or the [New Pull Request button](https://github.com/pyroteus/movement/compare)) to open a PR.
