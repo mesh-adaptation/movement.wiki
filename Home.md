@@ -2,7 +2,10 @@
 
 ## General Users
 
-See the [Movement webpage](https://pyroteus.github.io/movement/index.html) for its documentation, including details on the API and some demos.
+* [Movement webpage](https://pyroteus.github.io/movement/index.html).
+* [Movement API documentation](https://pyroteus.github.io/movement.html).
+* Demos can also be found on the webpage.
+* [Installation instructions](./Installation-Instructions).
 
 ## Developers
 
