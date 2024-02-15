@@ -4,11 +4,20 @@ This page documents highly recommended practices for contributions to the Moveme
 
 Movement uses an [MIT license](../blob/main/LICENSE). Please familiarise yourself with its terms.
 
-# Comments
+# GitHub comments
 
-* If you make a comment anywhere in the code and realise it wasn't quite right, DO NOT delete the comment. Many users have GitHub configured to send them emails and trying to track down a deleted comment from an email can cause a lot of confusion.
-* Instead of deleting the comment, edit it using ~~strikeout~~. (To do this, put `~~` before and after the text you want to strike out.)
-* For extra clarity, add another comment to explain that what you said was incorrect and why.
+* If you make a comment anywhere in the code and realise it wasn't quite right, **do not** delete the comment. Many users have GitHub configured to send them emails and trying to track down a deleted comment from an email can cause a lot of confusion.
+  * Instead of deleting the comment, edit it using ~~strikeout~~. (To do this, put `~~` before and after the text you want to strike out.)
+  * For extra clarity, add another comment to explain that what you said was incorrect and why.
+
+# Code comments
+
+* Make sure that comments are used wherever it isn't obvious what a piece of code is doing.
+* However, **do not** add comments when it is obvious, e.g.
+```
+# Rename the function
+f.rename("my_function")
+```
 
 # Issues
 
